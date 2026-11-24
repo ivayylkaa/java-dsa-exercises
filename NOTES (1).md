@@ -31,6 +31,7 @@ S: O(n) — Because we use nums1 array in the set |
 | SortedSquares | O(n) | O(n) | Space: O(n) because we made an array which grows with the input |
 | ContainsDuplicateII | O(n) | O(n) | Space:O(n) because we made an HashMap which grows with the input array |
 | FizzBuzz | O(n) | O(n) | Time:loop iterates n-times Space:ArrayList grows with input | 
+| RemoveElement | O(n) | O(1) | Time:loop iterates n-times Space:no variable growing with the input | 
 
 # Mistakes 
 | Task | Bug | Fix |
